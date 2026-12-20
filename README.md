@@ -1,3 +1,5 @@
+![Rodrigo Bezerra Oliveira - Cibersegurança, Redes e Cloud AWS](banner-cybersecurity.jpg)
+
 # Olá, eu sou o Rodrigo Bezerra Oliveira 👋
 
 ### Graduando em Ciência da Computação | Cibersegurança, Redes e Cloud
