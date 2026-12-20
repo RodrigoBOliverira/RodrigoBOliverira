@@ -1,4 +1,4 @@
-![Rodrigo Bezerra Oliveira - Cibersegurança, Redes e Cloud AWS](banner-cybersecurity.jpg)
+![Rodrigo Bezerra Oliveira - Cibersegurança, Redes e Cloud AWS](banner-cybersecurity-animado.gif)
 
 # Olá, eu sou o Rodrigo Bezerra Oliveira 👋
 
