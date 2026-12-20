@@ -41,6 +41,7 @@ Bootcamp **Santander — Cibersegurança do Zero à Prática** (DIO), 37h: IA e 
 ## 📫 Contato
 
 - GitHub: [@RodrigoBOliverira](https://github.com/RodrigoBOliverira)
+- LinkedIn: [Rodrigo Oliveira](https://www.linkedin.com/in/rodrigo-oliveira-406983106/)
 - Em evolução constante — aberto a aprender, colaborar e trocar conhecimento sobre cibersegurança.
 
 ---
