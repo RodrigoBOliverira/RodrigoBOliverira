@@ -11,7 +11,7 @@ Profissional em transição de carreira para a Tecnologia da Informação, com e
 ## 🎓 Formação e estudos em andamento
 
 - **Bacharelado em Ciência da Computação** — FMU (EAD), cursando, previsão de conclusão em 2029
-- **Bootcamp Santander — Cibersegurança do Zero à Prática** (DIO / Santander Open Academy)
+- **Bootcamp Santander — Cibersegurança do Zero à Prática** (DIO / Santander Open Academy) — concluído em dezembro de 2026, 37h, com certificado
 - **Bootcamp AWS Cybersecurity** (DIO) — participando
 - **CompTIA Network+** e **CompTIA Security+ (SY0-701)** — em preparação
 - **CCNA 200-301** — formação em redes de computadores em andamento
